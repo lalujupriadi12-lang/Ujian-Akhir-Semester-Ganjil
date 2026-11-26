@@ -1,0 +1,1426 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+    <title>SOAL ASAS GANJIL KELAS 5 - SDN 2 Lendang Tampel</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Fredoka & Nunito -->
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:wght@500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Canvas Confetti -->
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+
+    <style>
+        body {
+            font-family: 'Nunito', sans-serif;
+            background-color: #FFFDF7;
+            background-image: 
+                radial-gradient(#FFD6E0 2.5px, transparent 2.5px), 
+                radial-gradient(#C1E1C1 2.5px, #FFFDF7 2.5px);
+            background-size: 48px 48px;
+            background-position: 0 0, 24px 24px;
+            color: #334155;
+            overflow-x: hidden;
+            -webkit-tap-highlight-color: transparent;
+        }
+
+        h1, h2, h3, .font-fredoka {
+            font-family: 'Fredoka', sans-serif;
+        }
+
+        @keyframes floatSlow {
+            0%, 100% { transform: translateY(0px) rotate(0deg); }
+            50% { transform: translateY(-10px) rotate(4deg); }
+        }
+        @keyframes floatReverse {
+            0%, 100% { transform: translateY(0px) rotate(0deg); }
+            50% { transform: translateY(8px) rotate(-4deg); }
+        }
+        .animate-float { animation: floatSlow 4s ease-in-out infinite; }
+        .animate-float-rev { animation: floatReverse 5s ease-in-out infinite; }
+
+        .card-sd {
+            background: #FFFFFF;
+            border: 3px solid #E2E8F0;
+            border-radius: 1.75rem;
+            box-shadow: 0 8px 0 #CBD5E1;
+            transition: all 0.2s ease;
+        }
+        .card-pastel-pink {
+            background: #FFF0F5;
+            border: 3px solid #FBCFE8;
+            box-shadow: 0 6px 0 #F9A8D4;
+            border-radius: 1.75rem;
+        }
+        .card-pastel-blue {
+            background: #F0F9FF;
+            border: 3px solid #BAE6FD;
+            box-shadow: 0 6px 0 #7DD3FC;
+            border-radius: 1.75rem;
+        }
+        .card-pastel-yellow {
+            background: #FEFCE8;
+            border: 3px solid #FEF08A;
+            box-shadow: 0 6px 0 #FDE047;
+            border-radius: 1.75rem;
+        }
+
+        .btn-3d {
+            transition: all 0.15s ease;
+            position: relative;
+            top: 0;
+        }
+        .btn-3d:active {
+            top: 4px;
+            box-shadow: none !important;
+        }
+
+        .option-btn {
+            border: 2.5px solid #E2E8F0;
+            background: #FFFFFF;
+            box-shadow: 0 4px 0 #E2E8F0;
+            transition: all 0.15s ease;
+        }
+        .option-btn:hover {
+            background: #F8FAFC;
+            border-color: #93C5FD;
+            transform: translateY(-2px);
+        }
+        .option-btn.selected {
+            background: #EFF6FF;
+            border-color: #3B82F6;
+            box-shadow: 0 4px 0 #2563EB;
+        }
+        .option-btn.selected .opt-badge {
+            background: #3B82F6;
+            color: #FFFFFF;
+            border-color: #2563EB;
+        }
+
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar { width: 8px; height: 8px; }
+        ::-webkit-scrollbar-track { background: #FFF5F7; border-radius: 10px; }
+        ::-webkit-scrollbar-thumb { background: #F9A8D4; border-radius: 10px; }
+        ::-webkit-scrollbar-thumb:hover { background: #F472B6; }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col justify-between selection:bg-pink-200 selection:text-pink-900">
+
+    <!-- ORNAMEN DEKORATIF LATAR BELAKANG (SVG LUCU KHAS SD) -->
+    <div class="fixed inset-0 pointer-events-none z-0 overflow-hidden opacity-75">
+        <svg class="absolute top-6 left-4 w-28 h-20 text-sky-200 animate-float" viewBox="0 0 100 60" fill="currentColor">
+            <path d="M25,50 L75,50 C88,50 95,40 92,28 C90,18 80,14 71,17 C66,6 50,2 38,10 C29,16 26,25 27,31 C16,31 8,39 10,46 C12,50 18,50 25,50 Z"/>
+        </svg>
+        <svg class="absolute top-12 right-6 w-20 h-20 animate-float-rev hidden sm:block" viewBox="0 0 100 100">
+            <g transform="rotate(35 50 50)">
+                <rect x="40" y="20" width="20" height="55" rx="3" fill="#FDE047" stroke="#EAB308" stroke-width="3"/>
+                <rect x="40" y="12" width="20" height="10" rx="2" fill="#F472B6" stroke="#DB2777" stroke-width="3"/>
+                <polygon points="40,75 60,75 50,92" fill="#FED7AA" stroke="#EA580C" stroke-width="3"/>
+                <polygon points="47,86 53,86 50,92" fill="#334155"/>
+            </g>
+        </svg>
+        <svg class="absolute bottom-14 left-6 w-16 h-16 text-amber-200 animate-float-rev hidden md:block" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+        </svg>
+        <svg class="absolute bottom-10 right-8 w-24 h-24 text-emerald-200 animate-float hidden md:block" viewBox="0 0 100 100">
+            <path d="M15,30 Q32,22 50,32 Q68,22 85,30 L85,75 Q68,65 50,75 Q32,65 15,75 Z" fill="#A7F3D0" stroke="#34D399" stroke-width="4" stroke-linejoin="round"/>
+            <line x1="50" y1="32" x2="50" y2="75" stroke="#10B981" stroke-width="3"/>
+        </svg>
+    </div>
+
+    <!-- MODAL CUSTOM (PENGGANTI ALERT/CONFIRM) -->
+    <div id="customModal" class="fixed inset-0 bg-slate-900/50 backdrop-blur-sm z-50 hidden items-center justify-center p-4">
+        <div class="bg-white border-4 border-pink-300 rounded-3xl max-w-md w-full p-6 shadow-2xl text-center">
+            <div id="modalIcon" class="w-16 h-16 mx-auto mb-4 rounded-full bg-pink-100 text-pink-500 flex items-center justify-center text-3xl">
+                <i class="fas fa-bell"></i>
+            </div>
+            <h3 id="modalTitle" class="text-2xl font-bold text-slate-800 mb-2 font-fredoka">Perhatian</h3>
+            <p id="modalMessage" class="text-slate-600 mb-6 text-base leading-relaxed"></p>
+            <div id="modalActions" class="flex gap-3 justify-center">
+                <button id="modalCancelBtn" class="hidden px-5 py-2.5 rounded-2xl bg-slate-200 hover:bg-slate-300 text-slate-700 font-bold btn-3d shadow-[0_4px_0_#94A3B8]">
+                    Batal
+                </button>
+                <button id="modalConfirmBtn" class="px-6 py-2.5 rounded-2xl bg-pink-500 hover:bg-pink-600 text-white font-bold btn-3d shadow-[0_4px_0_#BE185D]">
+                    Mengerti
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- HEADER UTAMA APLIKASI -->
+    <header class="relative z-10 bg-gradient-to-r from-pink-200 via-purple-200 to-sky-200 border-b-4 border-white shadow-md">
+        <div class="max-w-7xl mx-auto px-4 py-3 sm:py-4 flex flex-wrap items-center justify-between gap-3">
+            <!-- Logo & Identitas Sekolah -->
+            <div class="flex items-center gap-3">
+                <div class="w-12 h-12 sm:w-14 sm:h-14 rounded-2xl bg-white border-3 border-amber-300 shadow-sm flex items-center justify-center text-2xl sm:text-3xl shrink-0">
+                    🏫
+                </div>
+                <div>
+                    <div class="flex items-center gap-2 flex-wrap">
+                        <span class="px-2.5 py-0.5 text-xs font-extrabold bg-amber-300 text-amber-900 rounded-full uppercase tracking-wider">
+                            SDN 2 Lendang Tampel
+                        </span>
+                        <span class="px-2.5 py-0.5 text-xs font-extrabold bg-emerald-300 text-emerald-900 rounded-full">
+                            Kelas 5
+                        </span>
+                    </div>
+                    <h1 class="text-lg sm:text-2xl font-extrabold text-slate-800 tracking-tight leading-tight mt-0.5">
+                        SOAL ASAS GANJIL KELAS 5
+                    </h1>
+                    <p class="text-xs sm:text-sm font-bold text-indigo-700">
+                        Mapel: Bahasa Indonesia • Guru: Lalu Muh. Jupriadi, S.Pd
+                    </p>
+                </div>
+            </div>
+
+            <!-- Info Peserta & Timer saat Ujian Berlangsung -->
+            <div id="examHeaderInfo" class="hidden items-center gap-3 bg-white/90 backdrop-blur px-4 py-2 rounded-2xl border-2 border-sky-300 shadow-sm">
+                <div class="text-right">
+                    <p class="text-xs font-bold text-slate-400 uppercase">Peserta Ujian</p>
+                    <p id="displayStudentName" class="text-sm font-extrabold text-slate-800 truncate max-w-[130px] sm:max-w-[200px]">-</p>
+                </div>
+                <div class="h-8 w-[2px] bg-slate-200"></div>
+                <div class="flex items-center gap-2 text-rose-600 font-fredoka font-bold text-lg">
+                    <i class="fas fa-clock animate-pulse"></i>
+                    <span id="timerDisplay">90:00</span>
+                </div>
+            </div>
+
+            <!-- Tombol Pengaturan Guru -->
+            <button onclick="openTeacherSettings()" title="Pengaturan Guru, Link HP Android & Google Sheets" class="px-3.5 py-2.5 rounded-xl bg-white/90 hover:bg-white text-slate-700 border-2 border-purple-300 text-xs sm:text-sm font-extrabold flex items-center gap-1.5 shadow-sm transition">
+                <i class="fas fa-cog text-purple-600"></i>
+                <span>Pengaturan & Link HP</span>
+            </button>
+        </div>
+    </header>
+
+    <!-- KONTEN UTAMA -->
+    <main class="relative z-10 flex-grow flex items-center justify-center p-4 sm:p-6">
+
+        <!-- ========================================================= -->
+        <!-- HALAMAN 1: LOGIN PESERTA & KUNCI PASSWORD                 -->
+        <!-- ========================================================= -->
+        <section id="loginScreen" class="w-full max-w-5xl grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
+            <!-- Kartu Sambutan & Komposisi Soal Kiri -->
+            <div class="lg:col-span-5 card-pastel-yellow p-6 sm:p-7 text-center relative overflow-hidden">
+                <div class="text-5xl sm:text-6xl mb-2 animate-bounce">🎒📚</div>
+                <h2 class="text-2xl font-extrabold text-amber-900 mb-1">Selamat Datang, Anak Hebat!</h2>
+                <p class="text-xs sm:text-sm text-amber-800 font-semibold mb-4 leading-relaxed">
+                    Asesmen Sumatif Akhir Semester (ASAS) Ganjil <strong>Bahasa Indonesia</strong> Bab 1 s.d. Bab 4.
+                </p>
+
+                <!-- Daftar Bab -->
+                <div class="bg-white/85 rounded-2xl p-3.5 text-left space-y-1.5 border-2 border-amber-200 text-xs font-bold text-slate-700 mb-3">
+                    <div class="flex items-center gap-2">
+                        <span class="w-5 h-5 rounded-full bg-pink-200 text-pink-700 flex items-center justify-center shrink-0">1</span>
+                        <span>Bab 1: Aku yang Unik</span>
+                    </div>
+                    <div class="flex items-center gap-2">
+                        <span class="w-5 h-5 rounded-full bg-sky-200 text-sky-700 flex items-center justify-center shrink-0">2</span>
+                        <span>Bab 2: Buku Jendela Dunia</span>
+                    </div>
+                    <div class="flex items-center gap-2">
+                        <span class="w-5 h-5 rounded-full bg-emerald-200 text-emerald-700 flex items-center justify-center shrink-0">3</span>
+                        <span>Bab 3: Ekspresi Diri Lewat Hobi</span>
+                    </div>
+                    <div class="flex items-center gap-2">
+                        <span class="w-5 h-5 rounded-full bg-purple-200 text-purple-700 flex items-center justify-center shrink-0">4</span>
+                        <span>Bab 4: Belajar Berwirausaha</span>
+                    </div>
+                </div>
+
+                <!-- Rincian 5 Bentuk Soal & Level Kognitif -->
+                <div class="bg-amber-100/90 rounded-2xl p-3 text-left border border-amber-300 text-[11px] font-bold text-amber-950 space-y-1">
+                    <p class="uppercase text-amber-800 font-extrabold mb-1"><i class="fas fa-shapes mr-1"></i> 50 Soal Interaktif Bervariasi:</p>
+                    <div class="grid grid-cols-2 gap-x-2 gap-y-0.5">
+                        <span>• 10 Pilihan Ganda (4 Opsi)</span>
+                        <span>• 10 PG Kompleks (3 Opsi)</span>
+                        <span>• 10 Menjodohkan</span>
+                        <span>• 10 Benar / Salah</span>
+                        <span class="col-span-2">• 10 Isian Singkat</span>
+                    </div>
+                    <div class="pt-1 mt-1 border-t border-amber-300/70 flex flex-wrap gap-1.5">
+                        <span class="px-2 py-0.5 bg-emerald-200 text-emerald-900 rounded-md">15 LOTS</span>
+                        <span class="px-2 py-0.5 bg-sky-200 text-sky-900 rounded-md">30 MOTS</span>
+                        <span class="px-2 py-0.5 bg-purple-200 text-purple-900 rounded-md">5 HOTS</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Form Login Kanan -->
+            <div class="lg:col-span-7 card-sd p-6 sm:p-8">
+                <div class="flex items-center gap-3 mb-5">
+                    <div class="w-12 h-12 rounded-2xl bg-pink-100 border-2 border-pink-300 flex items-center justify-center text-2xl">
+                        ✏️
+                    </div>
+                    <div>
+                        <h2 class="text-2xl font-extrabold text-slate-800">Data Peserta Ujian</h2>
+                        <p class="text-sm text-slate-500 font-semibold">Isi namamu dan masukkan kata sandi dari Pak Guru</p>
+                    </div>
+                </div>
+
+                <form id="loginForm" class="space-y-4">
+                    <div>
+                        <label class="block text-sm font-extrabold text-slate-700 mb-1.5">
+                            <i class="fas fa-user-graduate text-sky-500 mr-1"></i> Nama Lengkap Peserta
+                        </label>
+                        <input type="text" id="studentNameInput" required placeholder="Contoh: Ahmad Zaki Pratama"
+                            class="w-full px-4 py-3 rounded-2xl border-2 border-slate-300 focus:border-sky-400 focus:ring-4 focus:ring-sky-100 outline-none font-bold text-slate-700 transition">
+                    </div>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                        <div>
+                            <label class="block text-sm font-extrabold text-slate-700 mb-1.5">
+                                <i class="fas fa-id-badge text-emerald-500 mr-1"></i> Nomor Absen / NISN
+                            </label>
+                            <input type="text" id="studentAbsenInput" required placeholder="Contoh: 05"
+                                class="w-full px-4 py-3 rounded-2xl border-2 border-slate-300 focus:border-emerald-400 focus:ring-4 focus:ring-emerald-100 outline-none font-bold text-slate-700 transition">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-extrabold text-slate-700 mb-1.5">
+                                <i class="fas fa-school text-amber-500 mr-1"></i> Kelas & Sekolah
+                            </label>
+                            <input type="text" value="Kelas 5 - SDN 2 Lendang Tampel" readonly
+                                class="w-full px-4 py-3 rounded-2xl border-2 border-slate-200 bg-slate-100 font-bold text-slate-600 cursor-not-allowed text-xs sm:text-sm">
+                        </div>
+                    </div>
+
+                    <div>
+                        <label class="block text-sm font-extrabold text-slate-700 mb-1.5">
+                            <i class="fas fa-key text-pink-500 mr-1"></i> Kunci Password Masuk Ujian
+                        </label>
+                        <div class="relative">
+                            <input type="password" id="examPasswordInput" required placeholder="Masukkan password ujian..."
+                                class="w-full px-4 py-3 pr-12 rounded-2xl border-2 border-pink-300 bg-pink-50/40 focus:border-pink-500 focus:ring-4 focus:ring-pink-100 outline-none font-bold text-slate-700 transition">
+                            <button type="button" onclick="togglePasswordVisibility()" class="absolute right-4 top-1/2 -translate-y-1/2 text-slate-400 hover:text-pink-500 p-2">
+                                <i id="eyeIcon" class="fas fa-eye"></i>
+                            </button>
+                        </div>
+                        <p class="text-xs text-slate-500 mt-1.5 font-semibold">
+                            💡 Petunjuk default password: <span class="px-2 py-0.5 bg-purple-100 text-purple-700 rounded-md font-extrabold">SDN2LT</span> (Dapat diubah di menu Pengaturan & Link HP)
+                        </p>
+                    </div>
+
+                    <button type="submit" class="w-full mt-2 py-3.5 px-6 rounded-2xl bg-gradient-to-r from-sky-400 to-blue-500 hover:from-sky-500 hover:to-blue-600 text-white font-fredoka font-bold text-lg tracking-wide btn-3d shadow-[0_6px_0_#1D4ED8] flex items-center justify-center gap-2">
+                        <span>Mulai Mengerjakan Soal</span>
+                        <i class="fas fa-rocket"></i>
+                    </button>
+                </form>
+            </div>
+        </section>
+
+        <!-- ========================================================= -->
+        <!-- HALAMAN 2: ANTARMUKA UJIAN ONLINE INTERAKTIF              -->
+        <!-- ========================================================= -->
+        <section id="examScreen" class="hidden w-full max-w-7xl space-y-4">
+            
+            <!-- BAR FILTER BAB & KOTAK PENCARIAN CEPAT -->
+            <div class="card-pastel-blue p-4 flex flex-col lg:flex-row items-stretch lg:items-center justify-between gap-3">
+                <!-- Filter Per Bab -->
+                <div class="flex flex-wrap items-center gap-1.5 sm:gap-2">
+                    <span class="text-xs font-extrabold text-sky-900 uppercase mr-1">
+                        <i class="fas fa-filter mr-1"></i> Filter Bab:
+                    </span>
+                    <button onclick="setBabFilter('ALL')" id="filter-ALL" class="bab-filter-btn px-3 py-1.5 rounded-xl text-xs font-extrabold bg-sky-500 text-white shadow-sm transition">
+                        Semua (50)
+                    </button>
+                    <button onclick="setBabFilter(1)" id="filter-1" class="bab-filter-btn px-3 py-1.5 rounded-xl text-xs font-extrabold bg-white text-slate-700 hover:bg-pink-100 border border-sky-200 transition">
+                        Bab 1
+                    </button>
+                    <button onclick="setBabFilter(2)" id="filter-2" class="bab-filter-btn px-3 py-1.5 rounded-xl text-xs font-extrabold bg-white text-slate-700 hover:bg-amber-100 border border-sky-200 transition">
+                        Bab 2
+                    </button>
+                    <button onclick="setBabFilter(3)" id="filter-3" class="bab-filter-btn px-3 py-1.5 rounded-xl text-xs font-extrabold bg-white text-slate-700 hover:bg-emerald-100 border border-sky-200 transition">
+                        Bab 3
+                    </button>
+                    <button onclick="setBabFilter(4)" id="filter-4" class="bab-filter-btn px-3 py-1.5 rounded-xl text-xs font-extrabold bg-white text-slate-700 hover:bg-purple-100 border border-sky-200 transition">
+                        Bab 4
+                    </button>
+                </div>
+
+                <!-- Kotak Pencarian Cepat Soal -->
+                <div class="relative w-full lg:w-80">
+                    <i class="fas fa-search absolute left-3.5 top-1/2 -translate-y-1/2 text-sky-400"></i>
+                    <input type="text" id="quickSearchInput" oninput="handleQuickSearch(this.value)" placeholder="Cari kata kunci, tipe soal, atau nomor..."
+                        class="w-full pl-10 pr-8 py-2 rounded-xl border-2 border-sky-200 bg-white focus:border-sky-400 outline-none text-xs sm:text-sm font-bold text-slate-700">
+                    <button id="clearSearchBtn" onclick="clearSearch()" class="hidden absolute right-3 top-1/2 -translate-y-1/2 text-slate-400 hover:text-rose-500">
+                        <i class="fas fa-times-circle"></i>
+                    </button>
+                </div>
+            </div>
+
+            <!-- HASIL PENCARIAN CEPAT DROPDOWN -->
+            <div id="searchResultsBox" class="hidden bg-white border-3 border-amber-300 rounded-2xl p-4 shadow-lg">
+                <div class="flex items-center justify-between mb-2">
+                    <span class="text-xs font-extrabold text-amber-800 uppercase">
+                        <i class="fas fa-bolt text-amber-500 mr-1"></i> Hasil Pencarian Cepat Soal
+                    </span>
+                    <button onclick="clearSearch()" class="text-xs font-bold text-rose-500 hover:underline">Tutup</button>
+                </div>
+                <div id="searchResultsList" class="max-h-48 overflow-y-auto divide-y divide-slate-100 space-y-1"></div>
+            </div>
+
+            <!-- GRID UTAMA UJIAN: KIRI (AREA SOAL) & KANAN (NAVIGASI NOMOR) -->
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-5 items-start">
+                
+                <!-- KOLOM KIRI: KARTU SOAL AKTIF (8 KOLOM) -->
+                <div class="lg:col-span-8 card-sd p-5 sm:p-7 flex flex-col justify-between min-h-[480px]">
+                    <div>
+                        <!-- Header Nomor Soal, Bentuk Soal & Badge Level Kognitif -->
+                        <div class="flex flex-wrap items-center justify-between gap-2 pb-4 mb-5 border-b-2 border-dashed border-slate-200">
+                            <div class="flex flex-wrap items-center gap-2">
+                                <span id="currentQBadge" class="px-4 py-1.5 rounded-2xl bg-indigo-500 text-white font-fredoka font-bold text-base sm:text-lg shadow-sm">
+                                    Soal No. 1
+                                </span>
+                                <span id="currentTypeBadge" class="px-3 py-1 rounded-xl bg-amber-100 text-amber-800 text-xs font-extrabold border border-amber-300">
+                                    Pilihan Ganda
+                                </span>
+                                <span id="currentBabBadge" class="px-3 py-1 rounded-xl bg-pink-100 text-pink-700 text-xs font-extrabold border border-pink-200">
+                                    Bab 1: Aku yang Unik
+                                </span>
+                            </div>
+
+                            <div class="flex items-center gap-2">
+                                <span id="currentLevelBadge" class="px-3 py-1 rounded-xl bg-emerald-100 text-emerald-800 text-xs font-extrabold border border-emerald-300">
+                                    LOTS
+                                </span>
+                                <div class="hidden sm:flex items-center bg-slate-100 rounded-xl p-1 border border-slate-200">
+                                    <button onclick="changeFontSize(-1)" class="px-2 py-0.5 text-xs font-extrabold text-slate-600 hover:bg-white rounded-lg" title="Perkecil Teks">A-</button>
+                                    <button onclick="changeFontSize(1)" class="px-2 py-0.5 text-xs font-extrabold text-slate-600 hover:bg-white rounded-lg" title="Perbesar Teks">A+</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Kotak Stimulus / Bacaan Studi Kasus -->
+                        <div id="stimulusBox" class="hidden mb-5 p-4 rounded-2xl bg-amber-50/90 border-2 border-amber-200 text-slate-700 leading-relaxed">
+                            <div class="flex items-center gap-1.5 text-xs font-extrabold text-amber-700 uppercase mb-1">
+                                <i class="fas fa-book-open"></i> Bacalah teks berikut dengan cermat!
+                            </div>
+                            <p id="stimulusText" class="text-sm sm:text-base font-semibold italic whitespace-pre-line"></p>
+                        </div>
+
+                        <!-- Teks Pertanyaan -->
+                        <div id="questionText" class="text-base sm:text-lg font-extrabold text-slate-800 mb-5 leading-relaxed whitespace-pre-line">
+                            Memuat soal...
+                        </div>
+
+                        <!-- Area Jawaban Dinamis (PG / PG Kompleks / Menjodohkan / Benar-Salah / Isian Singkat) -->
+                        <div id="answerAreaContainer" class="space-y-3">
+                            <!-- Diisi via JavaScript sesuai jenis soal -->
+                        </div>
+                    </div>
+
+                    <!-- Navigasi Bawah -->
+                    <div class="mt-8 pt-4 border-t-2 border-slate-100 flex flex-wrap items-center justify-between gap-3">
+                        <button id="prevBtn" onclick="navigateQuestion(-1)" class="px-4 py-3 rounded-2xl bg-slate-200 hover:bg-slate-300 text-slate-700 font-bold text-sm btn-3d shadow-[0_4px_0_#94A3B8] flex items-center gap-2 disabled:opacity-40">
+                            <i class="fas fa-arrow-left"></i>
+                            <span>Sebelumnya</span>
+                        </button>
+
+                        <button id="doubtBtn" onclick="toggleDoubt()" class="px-4 py-3 rounded-2xl bg-amber-300 hover:bg-amber-400 text-amber-950 font-extrabold text-sm btn-3d shadow-[0_4px_0_#D97706] flex items-center gap-2">
+                            <i class="fas fa-flag"></i>
+                            <span id="doubtBtnText">Ragu-Ragu</span>
+                        </button>
+
+                        <button id="nextBtn" onclick="navigateQuestion(1)" class="px-5 py-3 rounded-2xl bg-sky-500 hover:bg-sky-600 text-white font-bold text-sm btn-3d shadow-[0_4px_0_#0369A1] flex items-center gap-2">
+                            <span>Selanjutnya</span>
+                            <i class="fas fa-arrow-right"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- KOLOM KANAN: PANEL PROGRES & NAVIGASI NOMOR SOAL (4 KOLOM) -->
+                <div class="lg:col-span-4 space-y-4">
+                    <!-- Kartu Penghitung Progres Real-Time -->
+                    <div class="card-pastel-pink p-4">
+                        <div class="flex items-center justify-between mb-2">
+                            <span class="text-xs font-extrabold text-pink-900 uppercase">
+                                <i class="fas fa-chart-pie mr-1"></i> Progres Pengerjaan
+                            </span>
+                            <span id="progressText" class="text-sm font-extrabold text-pink-700">0 / 50 Dijawab (0%)</span>
+                        </div>
+                        <div class="w-full h-4 bg-white rounded-full overflow-hidden border-2 border-pink-300 p-0.5">
+                            <div id="progressBar" class="h-full bg-gradient-to-r from-pink-400 to-rose-500 rounded-full transition-all duration-300" style="width: 0%"></div>
+                        </div>
+                        <div class="grid grid-cols-3 gap-2 mt-3 text-center text-xs font-extrabold">
+                            <div class="bg-white/85 rounded-xl p-1.5 border border-emerald-200 text-emerald-700">
+                                <span id="statAnswered" class="block text-base">0</span> Dijawab
+                            </div>
+                            <div class="bg-white/85 rounded-xl p-1.5 border border-amber-200 text-amber-700">
+                                <span id="statDoubt" class="block text-base">0</span> Ragu-ragu
+                            </div>
+                            <div class="bg-white/85 rounded-xl p-1.5 border border-slate-200 text-slate-600">
+                                <span id="statUnanswered" class="block text-base">50</span> Belum
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Daftar Nomor Soal -->
+                    <div class="card-sd p-4">
+                        <div class="flex items-center justify-between mb-3">
+                            <h3 class="text-sm font-extrabold text-slate-800">
+                                <i class="fas fa-th text-indigo-500 mr-1"></i> Navigasi Nomor Soal
+                            </h3>
+                            <span id="activeFilterLabel" class="text-[11px] font-bold px-2 py-0.5 bg-slate-100 rounded-lg text-slate-600">Semua Bab</span>
+                        </div>
+
+                        <div id="questionGrid" class="grid grid-cols-5 sm:grid-cols-10 lg:grid-cols-5 gap-2 max-h-[270px] overflow-y-auto pr-1">
+                            <!-- Nomor 1-50 dirender JS -->
+                        </div>
+
+                        <!-- Legenda Bentuk Soal & Warna -->
+                        <div class="mt-3 pt-3 border-t border-slate-100 space-y-2">
+                            <div class="flex flex-wrap gap-3 text-[11px] font-bold text-slate-600">
+                                <div class="flex items-center gap-1"><span class="w-3 h-3 rounded bg-emerald-400 inline-block"></span> Dijawab</div>
+                                <div class="flex items-center gap-1"><span class="w-3 h-3 rounded bg-amber-300 inline-block"></span> Ragu</div>
+                                <div class="flex items-center gap-1"><span class="w-3 h-3 rounded bg-slate-100 border border-slate-300 inline-block"></span> Belum</div>
+                                <div class="flex items-center gap-1"><span class="w-3 h-3 rounded ring-2 ring-indigo-500 bg-white inline-block"></span> Aktif</div>
+                            </div>
+                            <div class="text-[10px] font-bold text-slate-500 bg-slate-50 p-2 rounded-xl border border-slate-200">
+                                <strong>Panduan Nomor:</strong> 1-10 PG • 11-20 PG Kompleks • 21-30 Menjodohkan • 31-40 Benar/Salah • 41-50 Isian Singkat
+                            </div>
+                        </div>
+
+                        <!-- Tombol Selesai Ujian -->
+                        <button onclick="confirmFinishExam()" class="w-full mt-4 py-3 px-4 rounded-2xl bg-gradient-to-r from-emerald-400 to-teal-500 hover:from-emerald-500 hover:to-teal-600 text-white font-fredoka font-bold text-base btn-3d shadow-[0_5px_0_#0F766E] flex items-center justify-center gap-2">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Selesai & Kirim Nilai</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========================================================= -->
+        <!-- HALAMAN 3: HASIL SKOR OTOMATIS & SINKRON GOOGLE SHEETS     -->
+        <!-- ========================================================= -->
+        <section id="resultScreen" class="hidden w-full max-w-4xl space-y-6">
+            <div class="card-sd p-6 sm:p-8 text-center relative overflow-hidden">
+                <div id="sheetSyncStatus" class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-sky-100 text-sky-800 text-xs font-extrabold mb-4 border border-sky-200">
+                    <i class="fas fa-sync fa-spin"></i>
+                    <span>Menghubungkan & mengirim skor ke Google Sheets...</span>
+                </div>
+
+                <div class="text-6xl mb-2">🏆🎉</div>
+                <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-800">Hore! Ujian Telah Selesai</h2>
+                <p id="resultStudentInfo" class="text-sm sm:text-base font-bold text-slate-500 mt-1">
+                    Peserta: - | SDN 2 Lendang Tampel
+                </p>
+
+                <!-- Lingkaran Skor Akhir -->
+                <div class="my-6 flex flex-col sm:flex-row items-center justify-center gap-6">
+                    <div class="w-40 h-40 rounded-full bg-gradient-to-br from-pink-100 via-purple-100 to-sky-100 border-4 border-pink-400 shadow-lg flex flex-col items-center justify-center shrink-0">
+                        <span class="text-xs font-extrabold text-slate-500 uppercase">Nilai Akhir</span>
+                        <span id="finalScoreDisplay" class="text-5xl font-fredoka font-extrabold text-indigo-600">0</span>
+                        <span id="finalGradeLabel" class="text-xs font-extrabold px-2.5 py-0.5 rounded-full bg-emerald-200 text-emerald-800 mt-1">Sangat Baik</span>
+                    </div>
+
+                    <!-- Rincian Jawaban & Per Bab -->
+                    <div class="grid grid-cols-2 gap-3 text-left w-full sm:w-auto">
+                        <div class="p-3.5 rounded-2xl bg-emerald-50 border-2 border-emerald-200">
+                            <span class="text-xs font-bold text-emerald-700 block">Jawaban Benar</span>
+                            <span id="resCorrectCount" class="text-2xl font-fredoka font-extrabold text-emerald-600">0</span>
+                        </div>
+                        <div class="p-3.5 rounded-2xl bg-rose-50 border-2 border-rose-200">
+                            <span class="text-xs font-bold text-rose-700 block">Kurang Tepat</span>
+                            <span id="resWrongCount" class="text-2xl font-fredoka font-extrabold text-rose-600">0</span>
+                        </div>
+                        <div class="p-3.5 rounded-2xl bg-amber-50 border-2 border-amber-200 col-span-2">
+                            <span class="text-xs font-bold text-amber-800 block mb-1">Analisis Penguasaan Materi:</span>
+                            <div id="babBreakdownList" class="text-xs font-bold text-slate-700 space-y-1"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tombol Aksi Hasil -->
+                <div class="flex flex-wrap items-center justify-center gap-3 pt-4 border-t-2 border-slate-100">
+                    <button onclick="toggleReviewSection()" class="px-5 py-3 rounded-2xl bg-amber-300 hover:bg-amber-400 text-amber-950 font-extrabold text-sm btn-3d shadow-[0_4px_0_#D97706] flex items-center gap-2">
+                        <i class="fas fa-book-reader"></i>
+                        <span>Lihat Pembahasan Soal</span>
+                    </button>
+                    <button onclick="downloadCSVBackup()" class="px-5 py-3 rounded-2xl bg-emerald-500 hover:bg-emerald-600 text-white font-extrabold text-sm btn-3d shadow-[0_4px_0_#047857] flex items-center gap-2">
+                        <i class="fas fa-file-excel"></i>
+                        <span>Unduh Rekap Excel (.CSV)</span>
+                    </button>
+                    <button onclick="location.reload()" class="px-5 py-3 rounded-2xl bg-slate-200 hover:bg-slate-300 text-slate-700 font-extrabold text-sm btn-3d shadow-[0_4px_0_#94A3B8] flex items-center gap-2">
+                        <i class="fas fa-redo"></i>
+                        <span>Ujian Baru</span>
+                    </button>
+                </div>
+            </div>
+
+            <!-- SECTION PEMBAHASAN SOAL -->
+            <div id="reviewSection" class="hidden card-sd p-6 space-y-4">
+                <h3 class="text-xl font-extrabold text-slate-800 flex items-center gap-2">
+                    <i class="fas fa-lightbulb text-amber-400"></i> Pembahasan & Kunci Jawaban
+                </h3>
+                <div id="reviewListContainer" class="space-y-4 max-h-[520px] overflow-y-auto pr-2"></div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- MODAL PENGATURAN GURU, GOOGLE SHEETS & LINK HP ANDROID -->
+    <div id="teacherSettingsModal" class="fixed inset-0 bg-slate-900/60 backdrop-blur-sm z-50 hidden items-center justify-center p-4">
+        <div class="bg-white border-4 border-purple-300 rounded-3xl max-w-xl w-full p-6 shadow-2xl max-h-[90vh] overflow-y-auto">
+            <div class="flex items-center justify-between pb-3 mb-4 border-b-2 border-slate-100">
+                <h3 class="text-xl font-extrabold text-purple-900 flex items-center gap-2">
+                    <i class="fas fa-chalkboard-teacher text-purple-600"></i> Pengaturan Guru & Link HP Android
+                </h3>
+                <button onclick="closeTeacherSettings()" class="text-slate-400 hover:text-rose-500 text-xl p-1">
+                    <i class="fas fa-times-circle"></i>
+                </button>
+            </div>
+
+            <div class="space-y-4 text-sm">
+                <!-- Panduan Membuat Link HP Android -->
+                <div class="bg-sky-50 border-2 border-sky-200 rounded-2xl p-3.5 text-xs text-sky-950 space-y-1.5">
+                    <p class="font-extrabold text-sky-800 text-sm flex items-center gap-1.5">
+                        <i class="fas fa-mobile-alt text-sky-600"></i> Cara Membuat Link Aplikasi Siap Buka di Semua HP Android:
+                    </p>
+                    <ol class="list-decimal list-inside space-y-1 font-semibold">
+                        <li>Klik tombol <strong>"Unduh File HTML Siap Upload"</strong> di bawah ini (simpan sebagai <code>index.html</code>).</li>
+                        <li>Buka situs gratis <a href="https://tiiny.host" target="_blank" class="underline font-extrabold text-blue-600">tiiny.host</a> atau <a href="https://app.netlify.com/drop" target="_blank" class="underline font-extrabold text-blue-600">app.netlify.com/drop</a> di browser HP/Laptop.</li>
+                        <li>Unggah file <code>index.html</code> tersebut, dan Anda langsung mendapat <strong>Link URL (`https://...`)</strong> yang bisa langsung diklik murid lewat WhatsApp Android!</li>
+                    </ol>
+                    <button type="button" onclick="downloadStandaloneHTML()" class="mt-2 w-full py-2.5 px-4 rounded-xl bg-sky-500 hover:bg-sky-600 text-white font-extrabold flex items-center justify-center gap-2 shadow-sm">
+                        <i class="fas fa-download"></i> Unduh File index.html Siap Upload ke Link HP
+                    </button>
+                </div>
+
+                <div>
+                    <label class="block font-extrabold text-slate-700 mb-1">Kunci Password Masuk Siswa:</label>
+                    <input type="text" id="settingPasswordInput" class="w-full px-3.5 py-2.5 rounded-xl border-2 border-purple-200 font-bold text-slate-700">
+                </div>
+
+                <div>
+                    <label class="block font-extrabold text-slate-700 mb-1">
+                        URL Web App Google Apps Script (Google Sheets):
+                    </label>
+                    <input type="url" id="settingSheetUrlInput" placeholder="https://script.google.com/macros/s/XXXXX/exec" class="w-full px-3.5 py-2.5 rounded-xl border-2 border-emerald-200 font-semibold text-slate-700 text-xs">
+                    <p class="text-xs text-slate-500 mt-1">
+                        Tempelkan URL Web App Google Apps Script agar skor siswa otomatis terkirim ke Google Sheets.
+                    </p>
+                </div>
+
+                <div class="bg-slate-50 border-2 border-slate-200 rounded-2xl p-3">
+                    <div class="flex items-center justify-between mb-1">
+                        <span class="text-xs font-extrabold text-slate-700">Kode Google Apps Script:</span>
+                        <button type="button" onclick="copyAppsScriptCode()" class="px-2.5 py-1 rounded-lg bg-indigo-100 hover:bg-indigo-200 text-indigo-700 text-xs font-extrabold">
+                            <i class="fas fa-copy mr-1"></i> Salin Kode
+                        </button>
+                    </div>
+                    <textarea id="appsScriptCodeBox" readonly rows="4" class="w-full text-[11px] font-mono bg-slate-800 text-emerald-300 p-2.5 rounded-xl outline-none">function doPost(e) {
+  var sheet = SpreadsheetApp.getActiveSpreadsheet().getActiveSheet();
+  var data = JSON.parse(e.postData.contents);
+  sheet.appendRow([new Date(), data.nama, data.absen, data.sekolah, data.mapel, data.benar, data.salah, data.skor, data.rincianBab]);
+  return ContentService.createTextOutput(JSON.stringify({"status":"success"})).setMimeType(ContentService.MimeType.JSON);
+}</textarea>
+                </div>
+
+                <div class="flex justify-end gap-2 pt-2">
+                    <button type="button" onclick="closeTeacherSettings()" class="px-4 py-2 rounded-xl bg-slate-200 text-slate-700 font-bold">Batal</button>
+                    <button type="button" onclick="saveTeacherSettings()" class="px-5 py-2 rounded-xl bg-purple-600 hover:bg-purple-700 text-white font-bold btn-3d shadow-[0_4px_0_#581C87]">
+                        Simpan Pengaturan
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="relative z-10 text-center py-3 px-4 text-xs font-bold text-slate-500">
+        © 2026 SDN 2 Lendang Tampel • Bahasa Indonesia Kelas 5 • Guru: Lalu Muh. Jupriadi, S.Pd
+    </footer>
+
+    <!-- ========================================================= -->
+    <!-- SCRIPT LOGIKA APLIKASI & BANK 50 SOAL BERAGAM TIPE        -->
+    <!-- ========================================================= -->
+    <script>
+        let appConfig = {
+            password: localStorage.getItem('asas_sdn2lt_pwd') || 'SDN2LT',
+            googleSheetUrl: localStorage.getItem('asas_sdn2lt_sheet') || ''
+        };
+
+        /* 
+         * STRUKTUR 50 SOAL:
+         * - Nomor 1  - 10 : Pilihan Ganda (4 opsi) -> type: 'PG'
+         * - Nomor 11 - 20 : Pilihan Ganda Kompleks (3 opsi, pilih lebih dari 1) -> type: 'PGK'
+         * - Nomor 21 - 30 : Menjodohkan (3 pasangan per soal) -> type: 'MATCH'
+         * - Nomor 31 - 40 : Benar / Salah -> type: 'TF'
+         * - Nomor 41 - 50 : Isian Singkat -> type: 'SHORT'
+         * 
+         * DISTRIBUSI LEVEL KOGNITIF:
+         * - LOTS : 15 soal (Nomor 1-4, 11-13, 21-22, 31-33, 41-43 = 15 soal)
+         * - MOTS : 30 soal (Nomor 5-9, 14-19, 23-29, 34-39, 44-49 = 30 soal)
+         * - HOTS : 5 soal  (Nomor 10, 20, 30, 40, 50 = 5 soal)
+         */
+        const questionsData = [
+            // ================= 1. PILIHAN GANDA 4 OPSI (No. 1 - 10) =================
+            {
+                id: 1, type: 'PG', bab: 1, babTitle: "Bab 1: Aku yang Unik", level: "LOTS",
+                stimulus: "",
+                question: "Ciri khas yang membedakan seseorang dengan orang lain, baik dari segi fisik, sifat, hobi, maupun cita-cita disebut ....",
+                options: ["Persamaan diri", "Keunikan diri", "Kebiasaan umum", "Kewajiban siswa"],
+                answer: 1,
+                explanation: "Keunikan adalah ciri khas yang membedakan seseorang dengan orang lain."
+            },
+            {
+                id: 2, type: 'PG', bab: 1, babTitle: "Bab 1: Aku yang Unik", level: "LOTS",
+                stimulus: "",
+                question: "Kata sifat yang memiliki arti 'selalu gembira dan ceria' adalah ....",
+                options: ["Pendiam", "Periang", "Pemalu", "Pemberani"],
+                answer: 1,
+                explanation: "Periang artinya selalu gembira."
+            },
+            {
+                id: 3, type: 'PG', bab: 2, babTitle: "Bab 2: Buku Jendela Dunia", level: "LOTS",
+                stimulus: "",
+                question: "Buku yang berisi cerita khayalan atau hasil imajinasi pengarang seperti dongeng dan novel disebut buku ....",
+                options: ["Nonfiksi", "Fiksi", "Ensiklopedia", "Biografi"],
+                answer: 1,
+                explanation: "Buku fiksi berisi cerita khayalan atau imajinasi."
+            },
+            {
+                id: 4, type: 'PG', bab: 3, babTitle: "Bab 3: Ekspresi Diri Lewat Hobi", level: "LOTS",
+                stimulus: "",
+                question: "Kegiatan yang sangat disukai dan dilakukan seseorang pada waktu luang disebut ....",
+                options: ["Pekerjaan", "Hobi", "Kewajiban", "Tugas piket"],
+                answer: 1,
+                explanation: "Hobi adalah kegiatan yang disukai dan dilakukan pada waktu luang."
+            },
+            {
+                id: 5, type: 'PG', bab: 1, babTitle: "Bab 1: Aku yang Unik", level: "MOTS",
+                stimulus: "Perhatikan urutan kata sifat berikut: pemberani, pemalu, periang, pendiam.",
+                question: "Jika kamu mencari arti kata-kata tersebut di dalam kamus cetak, kata manakah yang akan kamu temukan paling awal?",
+                options: ["Pemberani", "Pemalu", "Periang", "Pendiam"],
+                answer: 1,
+                explanation: "Kata di kamus disusun sesuai abjad A-Z. Urutan huruf ke-4: pem-a-lu lebih awal daripada pem-b-erani, pen-d-iam, dan per-i-ang."
+            },
+            {
+                id: 6, type: 'PG', bab: 2, babTitle: "Bab 2: Buku Jendela Dunia", level: "MOTS",
+                stimulus: "",
+                question: "Rani ingin segera menemukan nomor halaman materi tentang 'Majas Metafora' di dalam buku paket Bahasa Indonesia. Bagian buku yang paling cepat membantu Rani adalah ....",
+                options: ["Sampul buku", "Daftar isi atau Indeks", "Glosarium", "Biodata ilustrator"],
+                answer: 1,
+                explanation: "Daftar isi memuat nomor halaman bab, sedangkan indeks memuat daftar istilah beserta halamannya."
+            },
+            {
+                id: 7, type: 'PG', bab: 2, babTitle: "Bab 2: Buku Jendela Dunia", level: "MOTS",
+                stimulus: "",
+                question: "Kalimat di bawah ini yang menggunakan majas metafora dengan tepat adalah ....",
+                options: ["Wajahnya bersinar bagaikan bulan purnama.", "Ayah bekerja keras sebagai tulang punggung keluarga.", "Angin berbisik lembut di sela dedaunan.", "Suaranya menggelegar membelah angkasa."],
+                answer: 1,
+                explanation: "'Tulang punggung keluarga' membandingkan ayah secara langsung tanpa kata pembanding."
+            },
+            {
+                id: 8, type: 'PG', bab: 3, babTitle: "Bab 3: Ekspresi Diri Lewat Hobi", level: "MOTS",
+                stimulus: "",
+                question: "Kata dasar 'sapu' dan 'tulis' apabila diberi awalan imbuhan me- akan berubah menjadi ....",
+                options: ["Mensapu dan mentulis", "Menyapu dan menulis", "Mesapu dan metulis", "Mengsapu dan mengtulis"],
+                answer: 1,
+                explanation: "Huruf awal 's' dan 't' luluh ketika bertemu imbuhan me- sehingga menjadi menyapu dan menulis."
+            },
+            {
+                id: 9, type: 'PG', bab: 4, babTitle: "Bab 4: Belajar Berwirausaha", level: "MOTS",
+                stimulus: "Rafi mengeluarkan modal sebesar Rp50.000,00 untuk membuat es buah. Setelah berjualan di bazar sekolah, semua es buah habis terjual dan Rafi memperoleh uang hasil penjualan sebesar Rp75.000,00.",
+                question: "Berdasarkan ilustrasi jual beli tersebut, kondisi yang dialami oleh Rafi adalah ....",
+                options: ["Mengalami kerugian sebesar Rp25.000,00", "Memperoleh keuntungan sebesar Rp25.000,00", "Mengalami kerugian sebesar Rp50.000,00", "Tidak mendapatkan keuntungan maupun kerugian"],
+                answer: 1,
+                explanation: "Hasil penjualan (Rp75.000) lebih besar daripada modal (Rp50.000), sehingga untung Rp25.000,00."
+            },
+            {
+                id: 10, type: 'PG', bab: 4, babTitle: "Bab 4: Belajar Berwirausaha", level: "HOTS",
+                stimulus: "Pada hari pertama berjualan puding cokelat, dagangan Ardi kurang laku karena rasanya terlalu manis dan kemasannya kurang menarik. Ardi sempat merasa sedih karena hasil penjualannya lebih kecil daripada modalnya.",
+                question: "Jika Ardi menerapkan sikap wirausahawan yang tangguh saat belajar dari kegagalan, analisis tindakan terbaik yang harus dilakukan Ardi berikutnya adalah ....",
+                options: ["Berhenti berjualan dan menyalahkan teman-temannya yang tidak membeli", "Mencari tahu penyebab kegagalan, memperbaiki takaran gula, membuat kemasan lebih menarik, dan mencoba berjualan kembali", "Menjual puding sisa kemarin dengan harga yang jauh lebih mahal agar modal kembali", "Memaksa adik kelas untuk membeli puding buatannya saat jam istirahat"],
+                answer: 1,
+                explanation: "Belajar dari kegagalan dilakukan dengan mencari penyebab, memperbaiki kesalahan, tidak putus asa, dan mencoba lagi lebih baik."
+            },
+
+            // ================= 2. PILIHAN GANDA KOMPLEKS 3 OPSI (No. 11 - 20) =================
+            {
+                id: 11, type: 'PGK', bab: 1, babTitle: "Bab 1: Aku yang Unik", level: "LOTS",
+                stimulus: "",
+                question: "Manakah di bawah ini yang termasuk contoh keunikan ciri fisik manusia? (Pilih lebih dari 1 jawaban benar)",
+                options: ["Bentuk rambut dan warna kulit", "Tinggi badan dan bentuk wajah", "Cita-cita menjadi dokter atau guru"],
+                answer: [0, 1],
+                explanation: "Ciri fisik meliputi bentuk rambut, warna kulit, tinggi badan, dan bentuk wajah."
+            },
+            {
+                id: 12, type: 'PGK', bab: 2, babTitle: "Bab 2: Buku Jendela Dunia", level: "LOTS",
+                stimulus: "",
+                question: "Manakah judul buku di bawah ini yang termasuk jenis buku NONFIKSI? (Pilih lebih dari 1 jawaban benar)",
+                options: ["Ensiklopedia Tata Surya", "Dongeng Kancil dan Buaya", "Biografi Ki Hajar Dewantara"],
+                answer: [0, 2],
+                explanation: "Ensiklopedia dan biografi berisi fakta/kenyataan sehingga termasuk buku nonfiksi."
+            },
+            {
+                id: 13, type: 'PGK', bab: 4, babTitle: "Bab 4: Belajar Berwirausaha", level: "LOTS",
+                stimulus: "",
+                question: "Sikap positif apa saja yang wajib dimiliki oleh seorang wirausahawan agar usahanya dipercaya pembeli? (Pilih lebih dari 1 jawaban benar)",
+                options: ["Jujur dan tidak berbohong kepada pembeli", "Ramah saat melayani pembeli", "Mudah menyerah saat dagangan belum laku"],
+                answer: [0, 1],
+                explanation: "Wirausahawan harus bersikap jujur, ramah, tekun, kreatif, dan pantang menyerah."
+            },
+            {
+                id: 14, type: 'PGK', bab: 1, babTitle: "Bab 1: Aku yang Unik", level: "MOTS",
+                stimulus: "",
+                question: "Tindakan manakah yang menunjukkan sikap menghargai keunikan teman di kelas? (Pilih lebih dari 1 jawaban benar)",
+                options: ["Berteman dengan siapa saja tanpa membeda-bedakan", "Saling membantu dan menghormati kelebihan teman", "Membanding-bandingkan kemampuan teman di depan kelas"],
+                answer: [0, 1],
+                explanation: "Menghargai keunikan teman dilakukan dengan berteman dengan siapa saja dan saling menghormati."
+            },
+            {
+                id: 15, type: 'PGK', bab: 1, babTitle: "Bab 1: Aku yang Unik", level: "MOTS",
+                stimulus: "",
+                question: "Pernyataan manakah yang benar mengenai fungsi dan susunan kamus? (Pilih lebih dari 1 jawaban benar)",
+                options: ["Membantu mengetahui arti kata yang belum dipahami", "Kata-kata disusun berdasarkan urutan abjad A sampai Z", "Berisi kumpulan cerita dongeng khayalan anak"],
+                answer: [0, 1],
+                explanation: "Kamus berisi kumpulan kata beserta artinya yang disusun urut abjad A sampai Z."
+            },
+            {
+                id: 16, type: 'PGK', bab: 2, babTitle: "Bab 2: Buku Jendela Dunia", level: "MOTS",
+                stimulus: "",
+                question: "Kalimat manakah di bawah ini yang mengandung majas metafora? (Pilih lebih dari 1 jawaban benar)",
+                options: ["Buku adalah jendela dunia.", "Dia berhasil menjadi bintang kelas semester ini.", "Wajahnya pucat seperti kapas putih."],
+                answer: [0, 1],
+                explanation: "'Jendela dunia' dan 'bintang kelas' adalah metafora karena membandingkan langsung tanpa kata 'seperti'."
+            },
+            {
+                id: 17, type: 'PGK', bab: 3, babTitle: "Bab 3: Ekspresi Diri Lewat Hobi", level: "MOTS",
+                stimulus: "",
+                question: "Manakah kalimat berikut yang menggunakan kata berimbuhan me- dengan penulisan yang tepat? (Pilih lebih dari 1 jawaban benar)",
+                options: ["Ayah menanam pohon mangga di kebun.", "Adik menggambar pemandangan pegunungan.", "Rina sedang mebaca buku cerita di teras."],
+                answer: [0, 1],
+                explanation: "'Menanam' dan 'menggambar' ditulis dengan tepat, sedangkan 'mebaca' seharusnya 'membaca'."
+            },
+            {
+                id: 18, type: 'PGK', bab: 3, babTitle: "Bab 3: Ekspresi Diri Lewat Hobi", level: "MOTS",
+                stimulus: "",
+                question: "Manfaat apa saja yang dapat diperoleh jika seseorang tekun mengembangkan hobinya? (Pilih lebih dari 1 jawaban benar)",
+                options: ["Mengisi waktu luang dengan kegiatan positif", "Dapat menjadi peluang usaha yang menghasilkan uang", "Membuat waktu istirahat menjadi terganggu setiap malam"],
+                answer: [0, 1],
+                explanation: "Hobi positif melatih kreativitas, mengisi waktu luang, dan dapat menjadi peluang usaha."
+            },
+            {
+                id: 19, type: 'PGK', bab: 4, babTitle: "Bab 4: Belajar Berwirausaha", level: "MOTS",
+                stimulus: "",
+                question: "Manakah pasangan ungkapan dan maknanya di bawah ini yang sesuai? (Pilih lebih dari 1 jawaban benar)",
+                options: ["Buah tangan = oleh-oleh", "Ringan tangan = suka membantu", "Rendah hati = mudah putus asa"],
+                answer: [0, 1],
+                explanation: "Buah tangan artinya oleh-oleh, ringan tangan artinya suka membantu, sedangkan rendah hati artinya tidak sombong."
+            },
+            {
+                id: 20, type: 'PGK', bab: 2, babTitle: "Bab 2: Buku Jendela Dunia", level: "HOTS",
+                stimulus: "Naskah buku cerita anak karya siswa kelas 5 telah selesai diketik. Agar layak terbit dan menarik minat pembaca anak-anak, naskah tersebut harus melalui tahapan penyuntingan dan pembuatan gambar.",
+                question: "Berdasarkan proses pembuatan buku yang benar, peran pihak mana saja yang dibutuhkan pada tahap tersebut? (Pilih lebih dari 1 jawaban benar)",
+                options: ["Editor untuk memeriksa dan memperbaiki kesalahan ejaan naskah", "Ilustrator untuk membuat gambar-gambar pendukung cerita", "Pembeli untuk mencetak buku di mesin percetakan"],
+                answer: [0, 1],
+                explanation: "Editor memperbaiki naskah dan ilustrator membuat gambar pendukung sebelum buku dicetak oleh percetakan."
+            },
+
+            // ================= 3. MENJODOHKAN (No. 21 - 30) =================
+            {
+                id: 21, type: 'MATCH', bab: 1, babTitle: "Bab 1: Aku yang Unik", level: "LOTS",
+                stimulus: "",
+                question: "Jodohkan kata sifat di sebelah kiri dengan artinya yang tepat di sebelah kanan!",
+                pairs: [
+                    { left: "1. Rajin", right: "Suka bekerja dan belajar" },
+                    { left: "2. Pendiam", right: "Tidak banyak berbicara" },
+                    { left: "3. Ramah", right: "Baik dan menyenangkan kepada orang lain" }
+                ],
+                explanation: "Rajin = suka belajar; Pendiam = tidak banyak bicara; Ramah = baik dan menyenangkan."
+            },
+            {
+                id: 22, type: 'MATCH', bab: 2, babTitle: "Bab 2: Buku Jendela Dunia", level: "LOTS",
+                stimulus: "",
+                question: "Jodohkan bagian-bagian buku di sebelah kiri dengan fungsinya yang tepat di sebelah kanan!",
+                pairs: [
+                    { left: "1. Glosarium", right: "Daftar kata sulit beserta artinya" },
+                    { left: "2. Daftar isi", right: "Memuat judul bab dan nomor halaman" },
+                    { left: "3. Sampul buku", right: "Bagian luar yang memuat judul buku" }
+                ],
+                explanation: "Glosarium = arti kata sulit; Daftar isi = judul bab & halaman; Sampul = bagian luar judul."
+            },
+            {
+                id: 23, type: 'MATCH', bab: 1, babTitle: "Bab 1: Aku yang Unik", level: "MOTS",
+                stimulus: "",
+                question: "Jodohkan contoh keunikan diri di sebelah kiri dengan kategori keunikannya di sebelah kanan!",
+                pairs: [
+                    { left: "1. Rambut ikal dan kulit sawo matang", right: "Ciri fisik" },
+                    { left: "2. Menyanyi dan bermain sepak bola", right: "Hobi atau kegemaran" },
+                    { left: "3. Menjadi guru atau pengusaha", right: "Cita-cita" }
+                ],
+                explanation: "Rambut/kulit adalah ciri fisik; menyanyi/sepak bola adalah hobi; guru/pengusaha adalah cita-cita."
+            },
+            {
+                id: 24, type: 'MATCH', bab: 2, babTitle: "Bab 2: Buku Jendela Dunia", level: "MOTS",
+                stimulus: "",
+                question: "Jodohkan pihak dalam proses pembuatan buku dengan tugasnya yang tepat!",
+                pairs: [
+                    { left: "1. Penulis", right: "Menentukan ide dan menyusun naskah" },
+                    { left: "2. Ilustrator", right: "Membuat gambar pendukung cerita" },
+                    { left: "3. Percetakan", right: "Mencetak naskah menjadi buku fisik" }
+                ],
+                explanation: "Penulis menyusun naskah, ilustrator membuat gambar, dan percetakan mencetak buku."
+            },
+            {
+                id: 25, type: 'MATCH', bab: 2, babTitle: "Bab 2: Buku Jendela Dunia", level: "MOTS",
+                stimulus: "",
+                question: "Jodohkan contoh kalimat bermajas metafora di sebelah kiri dengan maknanya di sebelah kanan!",
+                pairs: [
+                    { left: "1. Ayah adalah tulang punggung keluarga", right: "Penopang utama kebutuhan keluarga" },
+                    { left: "2. Buku adalah jendela dunia", right: "Sumber ilmu dan wawasan luas" },
+                    { left: "3. Rina menjadi bintang kelas", right: "Siswa paling berprestasi di kelas" }
+                ],
+                explanation: "Tulang punggung = penopang; jendela dunia = sumber ilmu; bintang kelas = paling berprestasi."
+            },
+            {
+                id: 26, type: 'MATCH', bab: 3, babTitle: "Bab 3: Ekspresi Diri Lewat Hobi", level: "MOTS",
+                stimulus: "",
+                question: "Jodohkan kata dasar di sebelah kiri dengan bentuk kata berimbuhan me- yang benar!",
+                pairs: [
+                    { left: "1. Sapu", right: "Menyapu" },
+                    { left: "2. Tanam", right: "Menanam" },
+                    { left: "3. Gambar", right: "Menggambar" }
+                ],
+                explanation: "Sapu -> menyapu; tanam -> menanam; gambar -> menggambar."
+            },
+            {
+                id: 27, type: 'MATCH', bab: 3, babTitle: "Bab 3: Ekspresi Diri Lewat Hobi", level: "MOTS",
+                stimulus: "",
+                question: "Jodohkan hobi di sebelah kiri dengan karya keterampilan yang dapat dihasilkan!",
+                pairs: [
+                    { left: "1. Hobi memasak", right: "Makanan atau kue untuk dijual" },
+                    { left: "2. Hobi menulis", right: "Buku cerita atau puisi" },
+                    { left: "3. Hobi menggambar", right: "Lukisan indah bernilai seni" }
+                ],
+                explanation: "Hobi memasak menghasilkan makanan, menulis menghasilkan cerita, menggambar menghasilkan lukisan."
+            },
+            {
+                id: 28, type: 'MATCH', bab: 4, babTitle: "Bab 4: Belajar Berwirausaha", level: "MOTS",
+                stimulus: "",
+                question: "Jodohkan istilah kegiatan jual beli di sebelah kiri dengan pengertiannya yang tepat!",
+                pairs: [
+                    { left: "1. Modal", right: "Uang atau barang untuk memulai usaha" },
+                    { left: "2. Keuntungan", right: "Hasil penjualan lebih besar dari modal" },
+                    { left: "3. Kerugian", right: "Hasil penjualan lebih kecil dari modal" }
+                ],
+                explanation: "Modal = dana awal usaha; Keuntungan = hasil > modal; Kerugian = hasil < modal."
+            },
+            {
+                id: 29, type: 'MATCH', bab: 4, babTitle: "Bab 4: Belajar Berwirausaha", level: "MOTS",
+                stimulus: "",
+                question: "Jodohkan ungkapan di sebelah kiri dengan arti kiasannya yang benar di sebelah kanan!",
+                pairs: [
+                    { left: "1. Berbunga-bunga", right: "Sangat senang atau bahagia" },
+                    { left: "2. Rendah hati", right: "Tidak sombong" },
+                    { left: "3. Besar hati", right: "Bangga atau berlapang dada" }
+                ],
+                explanation: "Berbunga-bunga = sangat senang; rendah hati = tidak sombong; besar hati = bangga/berlapang dada."
+            },
+            {
+                id: 30, type: 'MATCH', bab: 4, babTitle: "Bab 4: Belajar Berwirausaha", level: "HOTS",
+                stimulus: "Sebuah kelompok wirausaha siswa kelas 5 membagi peran anggotanya sesuai keahlian masing-masing agar bazar sekolah berjalan sukses.",
+                question: "Pasangkan keahlian anggota kelompok di sebelah kiri dengan pembagian tugas wirausaha yang paling efektif!",
+                pairs: [
+                    { left: "1. Siswa yang pandai menggambar", right: "Membuat poster promosi stan" },
+                    { left: "2. Siswa yang ramah dan sopan", right: "Melayani dan menyapa pembeli" },
+                    { left: "3. Siswa yang teliti berhitung", right: "Mencatat uang hasil penjualan" }
+                ],
+                explanation: "Pandai menggambar -> poster promosi; ramah -> melayani pembeli; teliti berhitung -> mencatat hasil penjualan."
+            },
+
+            // ================= 4. BENAR / SALAH (No. 31 - 40) =================
+            {
+                id: 31, type: 'TF', bab: 1, babTitle: "Bab 1: Aku yang Unik", level: "LOTS",
+                stimulus: "",
+                question: "Pernyataan: 'Setiap manusia memiliki keunikan masing-masing, sehingga kita tidak boleh mengejek penampilan fisik maupun membanding-bandingkan kemampuan teman.'\n\nApakah pernyataan tersebut BENAR atau SALAH?",
+                answer: true,
+                explanation: "BENAR. Menghargai keunikan dilakukan dengan tidak mengejek dan tidak membanding-bandingkan teman."
+            },
+            {
+                id: 32, type: 'TF', bab: 2, babTitle: "Bab 2: Buku Jendela Dunia", level: "LOTS",
+                stimulus: "",
+                question: "Pernyataan: 'Dongeng Kancil dan Cerita Rakyat termasuk contoh buku nonfiksi karena ditulis berdasarkan fakta sejarah.'\n\nApakah pernyataan tersebut BENAR atau SALAH?",
+                answer: false,
+                explanation: "SALAH. Dongeng dan cerita rakyat adalah cerita khayalan/imajinasi sehingga termasuk buku FIKSI."
+            },
+            {
+                id: 33, type: 'TF', bab: 3, babTitle: "Bab 3: Ekspresi Diri Lewat Hobi", level: "LOTS",
+                stimulus: "",
+                question: "Pernyataan: 'Imbuhan me- merupakan awalan yang ditambahkan pada kata dasar untuk membentuk kata kerja yang menunjukkan suatu kegiatan atau tindakan.'\n\nApakah pernyataan tersebut BENAR atau SALAH?",
+                answer: true,
+                explanation: "BENAR. Awalan me- membentuk kata kerja aktif seperti membaca, menulis, dan melukis."
+            },
+            {
+                id: 34, type: 'TF', bab: 1, babTitle: "Bab 1: Aku yang Unik", level: "MOTS",
+                stimulus: "",
+                question: "Pernyataan: 'Seseorang yang memiliki sifat pemalu berarti ia selalu gembira dan tidak pernah merasa takut saat tampil di depan banyak orang.'\n\nApakah pernyataan tersebut BENAR atau SALAH?",
+                answer: false,
+                explanation: "SALAH. Pemalu artinya kurang percaya diri saat bertemu orang, sedangkan selalu gembira adalah periang."
+            },
+            {
+                id: 35, type: 'TF', bab: 2, babTitle: "Bab 2: Buku Jendela Dunia", level: "MOTS",
+                stimulus: "",
+                question: "Pernyataan: 'Bagian indeks di dalam buku disusun secara acak tanpa memperhatikan urutan abjad agar pembaca lebih tertantang mencarinya.'\n\nApakah pernyataan tersebut BENAR atau SALAH?",
+                answer: false,
+                explanation: "SALAH. Indeks adalah daftar istilah penting yang disusun berdasarkan urutan abjad untuk memudahkan pencarian."
+            },
+            {
+                id: 36, type: 'TF', bab: 2, babTitle: "Bab 2: Buku Jendela Dunia", level: "MOTS",
+                stimulus: "",
+                question: "Pernyataan: 'Kalimat \"Ibu adalah cahaya hidupku\" menggunakan majas metafora karena membandingkan ibu dengan cahaya secara langsung tanpa kata pembanding.'\n\nApakah pernyataan tersebut BENAR atau SALAH?",
+                answer: true,
+                explanation: "BENAR. Majas metafora membandingkan dua hal secara langsung tanpa kata 'seperti' atau 'bagai'."
+            },
+            {
+                id: 37, type: 'TF', bab: 3, babTitle: "Bab 3: Ekspresi Diri Lewat Hobi", level: "MOTS",
+                stimulus: "",
+                question: "Pernyataan: 'Ketika menceritakan hobi kepada teman, kita sebaiknya menjelaskan nama hobi, alasan menyukainya, waktu melakukannya, serta manfaat yang diperoleh.'\n\nApakah pernyataan tersebut BENAR atau SALAH?",
+                answer: true,
+                explanation: "BENAR. Unsur cerita hobi meliputi nama hobi, alasan, alat/bahan, waktu, dan manfaat."
+            },
+            {
+                id: 38, type: 'TF', bab: 4, babTitle: "Bab 4: Belajar Berwirausaha", level: "MOTS",
+                stimulus: "",
+                question: "Pernyataan: 'Apabila seorang pedagang mengeluarkan modal Rp40.000,00 lalu memperoleh hasil penjualan Rp30.000,00, maka pedagang tersebut memperoleh keuntungan sebesar Rp10.000,00.'\n\nApakah pernyataan tersebut BENAR atau SALAH?",
+                answer: false,
+                explanation: "SALAH. Karena hasil penjualan (Rp30.000) lebih kecil dari modal (Rp40.000), pedagang tersebut mengalami KERUGIAN Rp10.000,00."
+            },
+            {
+                id: 39, type: 'TF', bab: 4, babTitle: "Bab 4: Belajar Berwirausaha", level: "MOTS",
+                stimulus: "",
+                question: "Pernyataan: 'Ungkapan \"buah tangan\" memiliki makna sebenarnya yaitu buah-buahan yang dibawa menggunakan kedua tangan.'\n\nApakah pernyataan tersebut BENAR atau SALAH?",
+                answer: false,
+                explanation: "SALAH. Ungkapan memiliki makna khusus (kiasan); 'buah tangan' bermakna oleh-oleh."
+            },
+            {
+                id: 40, type: 'TF', bab: 4, babTitle: "Bab 4: Belajar Berwirausaha", level: "HOTS",
+                stimulus: "Dalam kegiatan wirausaha kelompok di sekolah, setiap anggota sudah mendapatkan pembagian tugas masing-masing mulai dari membuat produk, mengemas, promosi, hingga mencatat keuangan.",
+                question: "Pernyataan: 'Jika anggota yang bertugas membuat poster promosi sudah selesai lebih awal, ia sebaiknya berdiam diri saja dan menolak membantu temannya yang kewalahan melayani pembeli karena itu bukan tugasnya.'\n\nApakah sikap tersebut BENAR atau SALAH?",
+                answer: false,
+                explanation: "SALAH. Kerja sama dalam berwirausaha membutuhkan tanggung jawab sekaligus sikap ringan tangan saling membantu demi kesuksesan bersama."
+            },
+
+            // ================= 5. ISIAN SINGKAT (No. 41 - 50) =================
+            {
+                id: 41, type: 'SHORT', bab: 1, babTitle: "Bab 1: Aku yang Unik", level: "LOTS",
+                stimulus: "",
+                question: "Buku atau sumber digital yang berisi kumpulan kata beserta artinya dan disusun berdasarkan urutan abjad A sampai Z disebut ....",
+                acceptedAnswers: ["kamus"],
+                placeholder: "Ketik 1 kata jawaban...",
+                explanation: "Jawaban yang tepat adalah: kamus."
+            },
+            {
+                id: 42, type: 'SHORT', bab: 2, babTitle: "Bab 2: Buku Jendela Dunia", level: "LOTS",
+                stimulus: "",
+                question: "Buku yang berisi informasi berdasarkan kenyataan atau fakta, seperti buku pelajaran dan ensiklopedia disebut buku ....",
+                acceptedAnswers: ["nonfiksi", "non fiksi", "buku nonfiksi"],
+                placeholder: "Ketik jawabanmu...",
+                explanation: "Jawaban yang tepat adalah: nonfiksi."
+            },
+            {
+                id: 43, type: 'SHORT', bab: 4, babTitle: "Bab 4: Belajar Berwirausaha", level: "LOTS",
+                stimulus: "",
+                question: "Orang yang menciptakan dan menjalankan kegiatan usaha untuk menghasilkan barang atau jasa disebut ....",
+                acceptedAnswers: ["wirausahawan", "pengusaha", "wirausaha"],
+                placeholder: "Ketik 1 kata jawaban...",
+                explanation: "Jawaban yang tepat adalah: wirausahawan atau pengusaha."
+            },
+            {
+                id: 44, type: 'SHORT', bab: 1, babTitle: "Bab 1: Aku yang Unik", level: "MOTS",
+                stimulus: "",
+                question: "Kata sifat yang memiliki arti 'tidak mudah takut saat menghadapi tantangan' adalah ....",
+                acceptedAnswers: ["pemberani", "berani"],
+                placeholder: "Ketik 1 kata sifat...",
+                explanation: "Jawaban yang tepat adalah: pemberani."
+            },
+            {
+                id: 45, type: 'SHORT', bab: 2, babTitle: "Bab 2: Buku Jendela Dunia", level: "MOTS",
+                stimulus: "",
+                question: "Gaya bahasa yang membandingkan dua hal secara langsung tanpa menggunakan kata pembanding 'seperti' atau 'bagai' disebut majas ....",
+                acceptedAnswers: ["metafora", "majas metafora"],
+                placeholder: "Ketik nama majas...",
+                explanation: "Jawaban yang tepat adalah: metafora."
+            },
+            {
+                id: 46, type: 'SHORT', bab: 2, babTitle: "Bab 2: Buku Jendela Dunia", level: "MOTS",
+                stimulus: "",
+                question: "Dalam proses pembuatan buku, pihak yang bertugas memeriksa dan memperbaiki kesalahan ejaan pada naskah sebelum dicetak adalah ....",
+                acceptedAnswers: ["editor", "penyunting"],
+                placeholder: "Ketik 1 kata jawaban...",
+                explanation: "Jawaban yang tepat adalah: editor."
+            },
+            {
+                id: 47, type: 'SHORT', bab: 3, babTitle: "Bab 3: Ekspresi Diri Lewat Hobi", level: "MOTS",
+                stimulus: "",
+                question: "Bentuk kata berimbuhan me- yang tepat dari kata dasar 'latih' adalah ....",
+                acceptedAnswers: ["melatih"],
+                placeholder: "Ketik kata berimbuhan...",
+                explanation: "Jawaban yang tepat adalah: melatih."
+            },
+            {
+                id: 48, type: 'SHORT', bab: 3, babTitle: "Bab 3: Ekspresi Diri Lewat Hobi", level: "MOTS",
+                stimulus: "",
+                question: "Bentuk kata berimbuhan me- yang tepat dari kata dasar 'baca' adalah ....",
+                acceptedAnswers: ["membaca"],
+                placeholder: "Ketik kata berimbuhan...",
+                explanation: "Jawaban yang tepat adalah: membaca."
+            },
+            {
+                id: 49, type: 'SHORT', bab: 4, babTitle: "Bab 4: Belajar Berwirausaha", level: "MOTS",
+                stimulus: "",
+                question: "Hasil lebih yang diperoleh pedagang dari penjualan setelah dikurangi jumlah modal awal disebut ....",
+                acceptedAnswers: ["keuntungan", "untung", "laba"],
+                placeholder: "Ketik 1 kata jawaban...",
+                explanation: "Jawaban yang tepat adalah: keuntungan (atau untung)."
+            },
+            {
+                id: 50, type: 'SHORT', bab: 4, babTitle: "Bab 4: Belajar Berwirausaha", level: "HOTS",
+                stimulus: "Paman baru saja pulang dari perjalanan dinas ke luar kota dan membawakan sekotak kue khas daerah untuk keluarga di rumah.",
+                question: "Berdasarkan materi ungkapan pada Bab 4, sekotak kue oleh-oleh yang dibawa Paman tersebut dalam ungkapan Bahasa Indonesia disebut ....",
+                acceptedAnswers: ["buah tangan"],
+                placeholder: "Ketik 2 kata ungkapan...",
+                explanation: "Jawaban yang tepat adalah: buah tangan (yang bermakna oleh-oleh)."
+            }
+        ];
+
+        // State Ujian
+        let state = {
+            studentName: '',
+            studentAbsen: '',
+            currentIndex: 0,
+            // Format jawaban:
+            // PG: number (0..3) atau null
+            // PGK: array of numbers (misal [0, 1]) atau []
+            // MATCH: array of strings/null sepanjang 3 (misal ["Suka bekerja...", null, ...])
+            // TF: boolean (true/false) atau null
+            // SHORT: string (misal "kamus")
+            answers: questionsData.map(q => {
+                if (q.type === 'PGK') return [];
+                if (q.type === 'MATCH') return [null, null, null];
+                if (q.type === 'SHORT') return '';
+                return null;
+            }),
+            doubts: new Array(50).fill(false),
+            activeBabFilter: 'ALL',
+            fontSizeStep: 0,
+            timerSeconds: 90 * 60,
+            timerInterval: null,
+            isFinished: false
+        };
+
+        // ================= HELPER STATUS TERJAWAB =================
+        function isQuestionAnswered(idx) {
+            const q = questionsData[idx];
+            const ans = state.answers[idx];
+            if (q.type === 'PG') return ans !== null;
+            if (q.type === 'PGK') return Array.isArray(ans) && ans.length > 0;
+            if (q.type === 'MATCH') return Array.isArray(ans) && ans.every(val => val !== null && val !== '');
+            if (q.type === 'TF') return ans === true || ans === false;
+            if (q.type === 'SHORT') return typeof ans === 'string' && ans.trim().length > 0;
+            return false;
+        }
+
+        function checkQuestionCorrectness(idx) {
+            const q = questionsData[idx];
+            const ans = state.answers[idx];
+
+            if (q.type === 'PG') {
+                return ans === q.answer;
+            }
+            if (q.type === 'PGK') {
+                if (!Array.isArray(ans) || ans.length !== q.answer.length) return false;
+                const sortedUser = [...ans].sort();
+                const sortedKey = [...q.answer].sort();
+                return sortedUser.every((v, i) => v === sortedKey[i]);
+            }
+            if (q.type === 'MATCH') {
+                if (!Array.isArray(ans)) return false;
+                return q.pairs.every((pair, i) => ans[i] === pair.right);
+            }
+            if (q.type === 'TF') {
+                return ans === q.answer;
+            }
+            if (q.type === 'SHORT') {
+                if (typeof ans !== 'string') return false;
+                const cleanUser = ans.trim().toLowerCase().replace(/[.,!?]/g, '');
+                return q.acceptedAnswers.some(valid => valid.toLowerCase() === cleanUser);
+            }
+            return false;
+        }
+
+        // ================= MODAL CUSTOM =================
+        function showModal({ title, message, icon = 'fa-bell', iconBg = 'bg-pink-100 text-pink-500', showCancel = false, confirmText = 'Mengerti', onConfirm = null }) {
+            const modal = document.getElementById('customModal');
+            document.getElementById('modalTitle').textContent = title;
+            document.getElementById('modalMessage').textContent = message;
+            const iconBox = document.getElementById('modalIcon');
+            iconBox.className = `w-16 h-16 mx-auto mb-4 rounded-full ${iconBg} flex items-center justify-center text-3xl`;
+            iconBox.innerHTML = `<i class="fas ${icon}"></i>`;
+
+            const cancelBtn = document.getElementById('modalCancelBtn');
+            const confirmBtn = document.getElementById('modalConfirmBtn');
+            confirmBtn.textContent = confirmText;
+
+            if (showCancel) cancelBtn.classList.remove('hidden');
+            else cancelBtn.classList.add('hidden');
+
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+
+            cancelBtn.onclick = () => {
+                modal.classList.add('hidden');
+                modal.classList.remove('flex');
+            };
+
+            confirmBtn.onclick = () => {
+                modal.classList.add('hidden');
+                modal.classList.remove('flex');
+                if (typeof onConfirm === 'function') onConfirm();
+            };
+        }
+
+        // ================= PENGATURAN GURU & UNDUH FILE HTML HP =================
+        function openTeacherSettings() {
+            document.getElementById('settingPasswordInput').value = appConfig.password;
+            document.getElementById('settingSheetUrlInput').value = appConfig.googleSheetUrl;
+            const modal = document.getElementById('teacherSettingsModal');
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+        }
+
+        function closeTeacherSettings() {
+            const modal = document.getElementById('teacherSettingsModal');
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+        }
+
+        function saveTeacherSettings() {
+            const newPwd = document.getElementById('settingPasswordInput').value.trim();
+            const newUrl = document.getElementById('settingSheetUrlInput').value.trim();
+
+            if (!newPwd) {
+                showModal({
+                    title: 'Password Kosong',
+                    message: 'Kunci password ujian tidak boleh kosong ya, Pak/Bu Guru.',
+                    icon: 'fa-exclamation-triangle',
+                    iconBg: 'bg-amber-100 text-amber-600'
+                });
+                return;
+            }
+
+            appConfig.password = newPwd;
+            appConfig.googleSheetUrl = newUrl;
+            localStorage.setItem('asas_sdn2lt_pwd', newPwd);
+            localStorage.setItem('asas_sdn2lt_sheet', newUrl);
+
+            closeTeacherSettings();
+            showModal({
+                title: 'Pengaturan Tersimpan!',
+                message: 'Kunci password dan tautan Google Sheets berhasil diperbarui.',
+                icon: 'fa-check-circle',
+                iconBg: 'bg-emerald-100 text-emerald-600'
+            });
+        }
+
+        function copyAppsScriptCode() {
+            const textarea = document.getElementById('appsScriptCodeBox');
+            textarea.select();
+            document.execCommand('copy');
+            showModal({
+                title: 'Kode Berhasil Disalin!',
+                message: 'Silakan tempelkan (Paste) kode tersebut ke Google Apps Script pada file Google Sheets Anda.',
+                icon: 'fa-clipboard-check',
+                iconBg: 'bg-indigo-100 text-indigo-600'
+            });
+        }
+
+        function downloadStandaloneHTML() {
+            // Menanamkan password dan URL sheet terbaru langsung ke dalam file HTML yang diunduh
+            let fullHtml = '<!DOCTYPE html>\n' + document.documentElement.outerHTML;
+            fullHtml = fullHtml.replace(
+                /password:\s*localStorage\.getItem\('asas_sdn2lt_pwd'\)\s*\|\|\s*'[^']*'/,
+                `password: localStorage.getItem('asas_sdn2lt_pwd') || '${appConfig.password.replace(/'/g, "\\'")}'`
+            );
+            fullHtml = fullHtml.replace(
+                /googleSheetUrl:\s*localStorage\.getItem\('asas_sdn2lt_sheet'\)\s*\|\|\s*'[^']*'/,
+                `googleSheetUrl: localStorage.getItem('asas_sdn2lt_sheet') || '${appConfig.googleSheetUrl.replace(/'/g, "\\'")}'`
+            );
+
+            const blob = new Blob([fullHtml], { type: 'text/html;charset=utf-8' });
+            const url = URL.createObjectURL(blob);
+            const a = document.createElement('a');
+            a.href = url;
+            a.download = 'index.html';
+            document.body.appendChild(a);
+            a.click();
+            document.body.removeChild(a);
+            URL.revokeObjectURL(url);
+        }
+
+        // ================= LOGIN PESERTA =================
+        function togglePasswordVisibility() {
+            const pwdInput = document.getElementById('examPasswordInput');
+            const eyeIcon = document.getElementById('eyeIcon');
+            if (pwdInput.type === 'password') {
+                pwdInput.type = 'text';
+                eyeIcon.className = 'fas fa-eye-slash';
+            } else {
+                pwdInput.type = 'password';
+                eyeIcon.className = 'fas fa-eye';
+            }
+        }
+
+        document.getElementById('loginForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const nameVal = document.getElementById('studentNameInput').value.trim();
+            const absenVal = document.getElementById('studentAbsenInput').value.trim();
+            const pwdVal = document.getElementById('examPasswordInput').value.trim();
+
+            if (pwdVal !== appConfig.password) {
+                showModal({
+                    title: 'Kunci Password Salah!',
+                    message: 'Password yang kamu masukkan belum tepat. Silakan tanya kunci password kepada Pak Guru Lalu Muh. Jupriadi, S.Pd ya!',
+                    icon: 'fa-lock',
+                    iconBg: 'bg-rose-100 text-rose-600'
+                });
+                return;
+            }
+
+            state.studentName = nameVal;
+            state.studentAbsen = absenVal;
+
+            document.getElementById('loginScreen').classList.add('hidden');
+            document.getElementById('examScreen').classList.remove('hidden');
+            
+            const headerInfo = document.getElementById('examHeaderInfo');
+            headerInfo.classList.remove('hidden');
+            headerInfo.classList.add('flex');
+            document.getElementById('displayStudentName').textContent = `${state.studentName} (${state.studentAbsen})`;
+
+            startTimer();
+            renderQuestionGrid();
+            renderCurrentQuestion();
+            updateProgressStats();
+        });
+
+        // ================= TIMER UJIAN =================
+        function startTimer() {
+            state.timerInterval = setInterval(() => {
+                if (state.timerSeconds <= 0) {
+                    clearInterval(state.timerInterval);
+                    finishExam();
+                    return;
+                }
+                state.timerSeconds--;
+                const mins = Math.floor(state.timerSeconds / 60);
+                const secs = state.timerSeconds % 60;
+                document.getElementById('timerDisplay').textContent = 
+                    `${String(mins).padStart(2, '0')}:${String(secs).padStart(2, '0')}`;
+            }, 1000);
+        }
+
+        // ================= RENDER 5 JENIS SOAL INTERAKTIF =================
+        function getTypeLabel(type) {
+            switch (type) {
+                case 'PG': return 'Pilihan Ganda (1 Jawaban)';
+                case 'PGK': return 'PG Kompleks (Pilih >1)';
+                case 'MATCH': return 'Menjodohkan';
+                case 'TF': return 'Benar / Salah';
+                case 'SHORT': return 'Isian Singkat';
+                default: return 'Soal';
+            }
+        }
+
+        function renderCurrentQuestion() {
+            const q = questionsData[state.currentIndex];
+            
+            document.getElementById('currentQBadge').textContent = `Soal No. ${q.id}`;
+            document.getElementById('currentTypeBadge').textContent = getTypeLabel(q.type);
+            document.getElementById('currentBabBadge').textContent = q.babTitle;
+
+            const levelBadge = document.getElementById('currentLevelBadge');
+            if (q.level === 'LOTS') {
+                levelBadge.textContent = 'LOTS • Pemahaman';
+                levelBadge.className = 'px-3 py-1 rounded-xl bg-emerald-100 text-emerald-800 text-xs font-extrabold border border-emerald-300';
+            } else if (q.level === 'MOTS') {
+                levelBadge.textContent = 'MOTS • Penerapan';
+                levelBadge.className = 'px-3 py-1 rounded-xl bg-sky-100 text-sky-800 text-xs font-extrabold border border-sky-300';
+            } else {
+                levelBadge.textContent = 'HOTS • Analisis Kasus';
+                levelBadge.className = 'px-3 py-1 rounded-xl bg-purple-100 text-purple-800 text-xs font-extrabold border border-purple-300';
+            }
+
+            const stimBox = document.getElementById('stimulusBox');
+            const stimText = document.getElementById('stimulusText');
+            if (q.stimulus && q.stimulus.trim() !== '') {
+                stimBox.classList.remove('hidden');
+                stimText.innerText = q.stimulus;
+            } else {
+                stimBox.classList.add('hidden');
+            }
+
+            document.getElementById('questionText').innerText = q.question;
+            applyFontSize();
+
+            const container = document.getElementById('answerAreaContainer');
+            container.innerHTML = '';
+
+            // 1. TIPE PILIHAN GANDA (4 OPSI)
+            if (q.type === 'PG') {
+                const letters = ['A', 'B', 'C', 'D'];
+                q.options.forEach((optText, idx) => {
+                    const isSelected = state.answers[state.currentIndex] === idx;
+                    const btn = document.createElement('button');
+                    btn.type = 'button';
+                    btn.className = `option-btn w-full text-left p-3.5 sm:p-4 rounded-2xl flex items-center gap-3.5 cursor-pointer ${isSelected ? 'selected' : ''}`;
+                    btn.onclick = () => {
+                        state.answers[state.currentIndex] = idx;
+                        renderCurrentQuestion();
+                        updateProgressStats();
+                    };
+                    btn.innerHTML = `
+                        <span class="opt-badge w-9 h-9 rounded-xl border-2 border-slate-300 bg-slate-100 text-slate-700 font-fredoka font-bold text-base flex items-center justify-center shrink-0 transition">
+                            ${letters[idx]}
+                        </span>
+                        <span class="font-bold text-slate-700 leading-snug ${getFontSizeClass()}">${optText}</span>
+                    `;
+                    container.appendChild(btn);
+                });
+            }
+
+            // 2. TIPE PILIHAN GANDA KOMPLEKS (3 OPSI, CENTANG LEBIH DARI 1)
+            else if (q.type === 'PGK') {
+                const hint = document.createElement('div');
+                hint.className = 'text-xs font-extrabold text-indigo-700 bg-indigo-50 px-3 py-2 rounded-xl border border-indigo-200 mb-2';
+                hint.innerHTML = `<i class="fas fa-check-double mr-1"></i> Petunjuk: Klik lebih dari satu kotak jawaban yang menurutmu benar!`;
+                container.appendChild(hint);
+
+                const currentSelected = state.answers[state.currentIndex] || [];
+                q.options.forEach((optText, idx) => {
+                    const isChecked = currentSelected.includes(idx);
+                    const btn = document.createElement('button');
+                    btn.type = 'button';
+                    btn.className = `option-btn w-full text-left p-3.5 sm:p-4 rounded-2xl flex items-center gap-3.5 cursor-pointer ${isChecked ? 'selected' : ''}`;
+                    btn.onclick = () => {
+                        let arr = [...(state.answers[state.currentIndex] || [])];
+                        if (arr.includes(idx)) arr = arr.filter(i => i !== idx);
+                        else arr.push(idx);
+                        state.answers[state.currentIndex] = arr;
+                        renderCurrentQuestion();
+                        updateProgressStats();
+                    };
+                    btn.innerHTML = `
+                        <span class="w-8 h-8 rounded-xl border-2 ${isChecked ? 'bg-blue-500 border-blue-600 text-white' : 'bg-slate-100 border-slate-300 text-transparent'} flex items-center justify-center shrink-0 transition">
+                            <i class="fas fa-check text-sm"></i>
+                        </span>
+                        <span class="font-bold text-slate-700 leading-snug ${getFontSizeClass()}">${optText}</span>
+                    `;
+                    container.appendChild(btn);
+                });
